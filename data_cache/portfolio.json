@@ -17,8 +17,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 46.8,
-      "unrealised": -0.53
+      "last": 46.81,
+      "unrealised": -0.52
     },
     {
       "ticker": "CVX",
@@ -53,8 +53,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 355.28,
-      "unrealised": -0.03
+      "last": 355.385,
+      "unrealised": -0.01
     }
   ],
   "closed": [
@@ -1191,10 +1191,10 @@
     },
     {
       "date": "2026-12-02",
-      "equity": 399.03
+      "equity": 399.05
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 149.43,
-  "equity": 399.03
+  "market_value": 149.45,
+  "equity": 399.05
 }
