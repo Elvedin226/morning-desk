@@ -17,8 +17,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 213.785,
-      "unrealised": 0.29
+      "last": 213.825,
+      "unrealised": 0.3
     },
     {
       "ticker": "AAPL",
@@ -34,7 +34,9 @@
       "exit_signal": {
         "type": "sma",
         "n": 5
-      }
+      },
+      "last": 345.76,
+      "unrealised": 0.04
     },
     {
       "ticker": "AXP",
@@ -50,7 +52,9 @@
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
-      }
+      },
+      "last": 314.54,
+      "unrealised": 0.23
     }
   ],
   "closed": [
@@ -1239,10 +1243,10 @@
     },
     {
       "date": "2026-12-03",
-      "equity": 399.78
+      "equity": 400.07
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 50.28,
-  "equity": 399.78
+  "market_value": 150.56,
+  "equity": 400.07
 }
