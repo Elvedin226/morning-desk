@@ -1,25 +1,7 @@
 {
   "start_equity": 421.0,
-  "cash": 249.6,
+  "cash": 249.51,
   "positions": [
-    {
-      "ticker": "VZ",
-      "side": "long",
-      "qty": 1.0535,
-      "entry": 47.28,
-      "stop": 43.4976,
-      "target": 59.1,
-      "opened": "2026-11-25",
-      "cost_basis": 49.83,
-      "forced": false,
-      "note": "IBS 0.00",
-      "exit_signal": {
-        "type": "ibs",
-        "level": 0.8
-      },
-      "last": 46.81,
-      "unrealised": -0.52
-    },
     {
       "ticker": "CVX",
       "side": "long",
@@ -35,26 +17,40 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 213.61,
-      "unrealised": 0.25
+      "last": 213.785,
+      "unrealised": 0.29
     },
     {
-      "ticker": "HD",
+      "ticker": "AAPL",
       "side": "long",
-      "qty": 0.1404,
-      "entry": 355.29,
-      "stop": 326.8668,
-      "target": 444.1125,
-      "opened": "2026-12-01",
-      "cost_basis": 49.91,
+      "qty": 0.1447,
+      "entry": 345.305,
+      "stop": 317.6806,
+      "target": 400.5538,
+      "opened": "2026-12-03",
+      "cost_basis": 49.99,
       "forced": false,
-      "note": "IBS 0.00",
+      "note": "RSI-2 4.9",
+      "exit_signal": {
+        "type": "sma",
+        "n": 5
+      }
+    },
+    {
+      "ticker": "AXP",
+      "side": "long",
+      "qty": 0.1597,
+      "entry": 312.96,
+      "stop": 287.9232,
+      "target": 391.2,
+      "opened": "2026-12-03",
+      "cost_basis": 50.0,
+      "forced": false,
+      "note": "IBS 0.06",
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
-      },
-      "last": 355.385,
-      "unrealised": -0.01
+      }
     }
   ],
   "closed": [
@@ -938,6 +934,54 @@
       "proceeds": 50.2,
       "pnl": 0.37,
       "pnl_pct": 0.73
+    },
+    {
+      "ticker": "VZ",
+      "side": "long",
+      "qty": 1.0535,
+      "entry": 47.28,
+      "stop": 43.4976,
+      "target": 59.1,
+      "opened": "2026-11-25",
+      "cost_basis": 49.83,
+      "forced": false,
+      "note": "IBS 0.00",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 46.81,
+      "unrealised": -0.52,
+      "exit": 47.695,
+      "reason": "ibs exit",
+      "closed": "2026-12-03",
+      "proceeds": 50.22,
+      "pnl": 0.39,
+      "pnl_pct": 0.79
+    },
+    {
+      "ticker": "HD",
+      "side": "long",
+      "qty": 0.1404,
+      "entry": 355.29,
+      "stop": 326.8668,
+      "target": 444.1125,
+      "opened": "2026-12-01",
+      "cost_basis": 49.91,
+      "forced": false,
+      "note": "IBS 0.00",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 355.385,
+      "unrealised": -0.01,
+      "exit": 354.03,
+      "reason": "ibs exit",
+      "closed": "2026-12-03",
+      "proceeds": 49.68,
+      "pnl": -0.23,
+      "pnl_pct": -0.46
     }
   ],
   "equity_curve": [
@@ -1192,9 +1236,13 @@
     {
       "date": "2026-12-02",
       "equity": 399.05
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 399.78
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 149.45,
-  "equity": 399.05
+  "market_value": 50.28,
+  "equity": 399.78
 }
