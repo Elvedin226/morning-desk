@@ -17,7 +17,7 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 212.34,
+      "last": 212.31,
       "unrealised": -0.05
     },
     {
@@ -35,8 +35,8 @@
         "type": "sma",
         "n": 5
       },
-      "last": 346.765,
-      "unrealised": 0.19
+      "last": 345.87,
+      "unrealised": 0.06
     },
     {
       "ticker": "AXP",
@@ -53,8 +53,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 313.07,
-      "unrealised": -0.0
+      "last": 309.04,
+      "unrealised": -0.65
     }
   ],
   "closed": [
@@ -1247,10 +1247,10 @@
     },
     {
       "date": "2026-12-04",
-      "equity": 399.63
+      "equity": 398.85
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 150.12,
-  "equity": 399.63
+  "market_value": 149.34,
+  "equity": 398.85
 }
