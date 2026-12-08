@@ -1,6 +1,6 @@
 {
   "start_equity": 421.0,
-  "cash": 250.12,
+  "cash": 300.65,
   "positions": [
     {
       "ticker": "CVX",
@@ -17,44 +17,24 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 212.03,
-      "unrealised": -0.12
+      "last": 212.45,
+      "unrealised": -0.02
     },
     {
-      "ticker": "AXP",
+      "ticker": "PFE",
       "side": "long",
-      "qty": 0.1597,
-      "entry": 312.96,
-      "stop": 287.9232,
-      "target": 391.2,
-      "opened": "2026-12-03",
-      "cost_basis": 50.0,
-      "forced": false,
-      "note": "IBS 0.06",
-      "exit_signal": {
-        "type": "ibs",
-        "level": 0.8
-      },
-      "last": 308.43,
-      "unrealised": -0.74
-    },
-    {
-      "ticker": "ADBE",
-      "side": "long",
-      "qty": 0.2322,
-      "entry": 214.91,
-      "stop": 197.7172,
-      "target": 268.6375,
+      "qty": 1.7436,
+      "entry": 28.73,
+      "stop": 26.4316,
+      "target": 35.9125,
       "opened": "2026-12-08",
-      "cost_basis": 49.93,
+      "cost_basis": 50.12,
       "forced": false,
-      "note": "IBS 0.03",
+      "note": "IBS 0.04",
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
-      },
-      "last": 214.88,
-      "unrealised": -0.03
+      }
     }
   ],
   "closed": [
@@ -1010,6 +990,54 @@
       "proceeds": 50.54,
       "pnl": 0.55,
       "pnl_pct": 1.1
+    },
+    {
+      "ticker": "AXP",
+      "side": "long",
+      "qty": 0.1597,
+      "entry": 312.96,
+      "stop": 287.9232,
+      "target": 391.2,
+      "opened": "2026-12-03",
+      "cost_basis": 50.0,
+      "forced": false,
+      "note": "IBS 0.06",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 308.43,
+      "unrealised": -0.74,
+      "exit": 309.88,
+      "reason": "ibs exit",
+      "closed": "2026-12-08",
+      "proceeds": 49.46,
+      "pnl": -0.54,
+      "pnl_pct": -1.07
+    },
+    {
+      "ticker": "ADBE",
+      "side": "long",
+      "qty": 0.2322,
+      "entry": 214.91,
+      "stop": 197.7172,
+      "target": 268.6375,
+      "opened": "2026-12-08",
+      "cost_basis": 49.93,
+      "forced": false,
+      "note": "IBS 0.03",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 214.88,
+      "unrealised": -0.03,
+      "exit": 220.58,
+      "reason": "ibs exit",
+      "closed": "2026-12-08",
+      "proceeds": 51.19,
+      "pnl": 1.26,
+      "pnl_pct": 2.53
     }
   ],
   "equity_curve": [
@@ -1275,10 +1303,10 @@
     },
     {
       "date": "2026-12-08",
-      "equity": 399.14
+      "equity": 400.74
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 149.02,
-  "equity": 399.14
+  "market_value": 49.97,
+  "equity": 400.74
 }
