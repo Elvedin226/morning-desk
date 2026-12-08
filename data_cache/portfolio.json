@@ -17,7 +17,7 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 212.02,
+      "last": 212.03,
       "unrealised": -0.12
     },
     {
@@ -52,7 +52,9 @@
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
-      }
+      },
+      "last": 214.88,
+      "unrealised": -0.03
     }
   ],
   "closed": [
@@ -1273,10 +1275,10 @@
     },
     {
       "date": "2026-12-08",
-      "equity": 399.17
+      "equity": 399.14
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 99.12,
-  "equity": 399.17
+  "market_value": 149.02,
+  "equity": 399.14
 }
