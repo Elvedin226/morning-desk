@@ -1,6 +1,6 @@
 {
   "start_equity": 421.0,
-  "cash": 300.65,
+  "cash": 250.5,
   "positions": [
     {
       "ticker": "CVX",
@@ -17,8 +17,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 212.45,
-      "unrealised": -0.02
+      "last": 212.43,
+      "unrealised": -0.03
     },
     {
       "ticker": "PFE",
@@ -31,6 +31,24 @@
       "cost_basis": 50.12,
       "forced": false,
       "note": "IBS 0.04",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 28.715,
+      "unrealised": -0.05
+    },
+    {
+      "ticker": "LLY",
+      "side": "long",
+      "qty": 0.0352,
+      "entry": 1424.1,
+      "stop": 1310.172,
+      "target": 1780.125,
+      "opened": "2026-12-09",
+      "cost_basis": 50.15,
+      "forced": false,
+      "note": "IBS 0.08",
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
@@ -1304,9 +1322,13 @@
     {
       "date": "2026-12-08",
       "equity": 400.74
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 400.68
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 49.97,
-  "equity": 400.74
+  "market_value": 100.03,
+  "equity": 400.68
 }
