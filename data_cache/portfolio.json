@@ -17,7 +17,7 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 212.37,
+      "last": 212.38,
       "unrealised": -0.04
     },
     {
@@ -35,7 +35,7 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 28.37,
+      "last": 28.375,
       "unrealised": -0.65
     },
     {
@@ -53,8 +53,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 1407.6899,
-      "unrealised": -0.6
+      "last": 1407.27,
+      "unrealised": -0.61
     }
   ],
   "closed": [
@@ -1331,10 +1331,10 @@
     },
     {
       "date": "2026-12-10",
-      "equity": 399.47
+      "equity": 399.46
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 148.97,
-  "equity": 399.47
+  "market_value": 148.96,
+  "equity": 399.46
 }
