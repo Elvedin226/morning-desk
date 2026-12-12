@@ -17,8 +17,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 210.06,
-      "unrealised": -0.58
+      "last": 198.47,
+      "unrealised": -3.31
     },
     {
       "ticker": "PFE",
@@ -35,8 +35,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 28.0533,
-      "unrealised": -1.21
+      "last": 27.82,
+      "unrealised": -1.61
     },
     {
       "ticker": "LLY",
@@ -53,8 +53,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 1369.77,
-      "unrealised": -1.93
+      "last": 1374.86,
+      "unrealised": -1.75
     }
   ],
   "closed": [
@@ -1336,9 +1336,13 @@
     {
       "date": "2026-12-11",
       "equity": 397.04
+    },
+    {
+      "date": "2026-12-12",
+      "equity": 394.08
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 146.54,
-  "equity": 397.04
+  "market_value": 143.58,
+  "equity": 394.08
 }
