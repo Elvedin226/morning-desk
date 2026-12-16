@@ -17,8 +17,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 1331.11,
-      "unrealised": -3.29
+      "last": 1325.6899,
+      "unrealised": -3.49
     },
     {
       "ticker": "AVGO",
@@ -35,8 +35,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 360.68,
-      "unrealised": 1.74
+      "last": 359.73,
+      "unrealised": 1.6
     },
     {
       "ticker": "WMT",
@@ -52,7 +52,9 @@
       "exit_signal": {
         "type": "sma",
         "n": 5
-      }
+      },
+      "last": 119.37,
+      "unrealised": -0.05
     }
   ],
   "closed": [
@@ -1417,10 +1419,10 @@
     },
     {
       "date": "2026-12-16",
-      "equity": 393.22
+      "equity": 392.85
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 97.53,
-  "equity": 393.22
+  "market_value": 146.34,
+  "equity": 392.85
 }
