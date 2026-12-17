@@ -17,8 +17,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 1322.735,
-      "unrealised": -3.59
+      "last": 1325.735,
+      "unrealised": -3.48
     },
     {
       "ticker": "WMT",
@@ -35,8 +35,8 @@
         "type": "sma",
         "n": 5
       },
-      "last": 119.38,
-      "unrealised": -0.04
+      "last": 120.12,
+      "unrealised": 0.26
     },
     {
       "ticker": "KO",
@@ -53,8 +53,8 @@
         "type": "sma",
         "n": 5
       },
-      "last": 92.665,
-      "unrealised": -0.1
+      "last": 92.81,
+      "unrealised": -0.02
     }
   ],
   "closed": [
@@ -1447,10 +1447,10 @@
     },
     {
       "date": "2026-12-17",
-      "equity": 396.13
+      "equity": 396.62
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 145.17,
-  "equity": 396.13
+  "market_value": 145.66,
+  "equity": 396.62
 }
