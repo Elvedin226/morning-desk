@@ -1,60 +1,38 @@
 {
   "start_equity": 421.0,
-  "cash": 250.96,
+  "cash": 297.85,
   "positions": [
     {
       "ticker": "LLY",
       "side": "long",
-      "qty": 0.0352,
-      "entry": 1424.1,
-      "stop": 1310.172,
-      "target": 1780.125,
-      "opened": "2026-12-09",
-      "cost_basis": 50.15,
+      "qty": 0.0379,
+      "entry": 1309.16,
+      "stop": 1204.4272,
+      "target": 1518.6256,
+      "opened": "2026-12-18",
+      "cost_basis": 49.64,
       "forced": false,
-      "note": "IBS 0.08",
+      "note": "RSI-2 0.8",
+      "exit_signal": {
+        "type": "sma",
+        "n": 5
+      }
+    },
+    {
+      "ticker": "NOW",
+      "side": "long",
+      "qty": 0.6346,
+      "entry": 78.235,
+      "stop": 71.9762,
+      "target": 97.7938,
+      "opened": "2026-12-18",
+      "cost_basis": 49.67,
+      "forced": false,
+      "note": "IBS 0.01",
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
-      },
-      "last": 1325.735,
-      "unrealised": -3.48
-    },
-    {
-      "ticker": "WMT",
-      "side": "long",
-      "qty": 0.4116,
-      "entry": 119.43,
-      "stop": 109.8756,
-      "target": 138.5388,
-      "opened": "2026-12-16",
-      "cost_basis": 49.18,
-      "forced": false,
-      "note": "RSI-2 0.5",
-      "exit_signal": {
-        "type": "sma",
-        "n": 5
-      },
-      "last": 120.12,
-      "unrealised": 0.26
-    },
-    {
-      "ticker": "KO",
-      "side": "long",
-      "qty": 0.5339,
-      "entry": 92.795,
-      "stop": 85.3714,
-      "target": 107.6422,
-      "opened": "2026-12-17",
-      "cost_basis": 49.57,
-      "forced": false,
-      "note": "RSI-2 1.5",
-      "exit_signal": {
-        "type": "sma",
-        "n": 5
-      },
-      "last": 92.81,
-      "unrealised": -0.02
+      }
     }
   ],
   "closed": [
@@ -1154,6 +1132,78 @@
       "proceeds": 54.02,
       "pnl": 5.08,
       "pnl_pct": 10.38
+    },
+    {
+      "ticker": "LLY",
+      "side": "long",
+      "qty": 0.0352,
+      "entry": 1424.1,
+      "stop": 1310.172,
+      "target": 1780.125,
+      "opened": "2026-12-09",
+      "cost_basis": 50.15,
+      "forced": false,
+      "note": "IBS 0.08",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 1325.735,
+      "unrealised": -3.48,
+      "exit": 1310.172,
+      "reason": "stop",
+      "closed": "2026-12-18",
+      "proceeds": 46.09,
+      "pnl": -4.06,
+      "pnl_pct": -8.09
+    },
+    {
+      "ticker": "WMT",
+      "side": "long",
+      "qty": 0.4116,
+      "entry": 119.43,
+      "stop": 109.8756,
+      "target": 138.5388,
+      "opened": "2026-12-16",
+      "cost_basis": 49.18,
+      "forced": false,
+      "note": "RSI-2 0.5",
+      "exit_signal": {
+        "type": "sma",
+        "n": 5
+      },
+      "last": 120.12,
+      "unrealised": 0.26,
+      "exit": 122.0,
+      "reason": "sma exit",
+      "closed": "2026-12-18",
+      "proceeds": 50.19,
+      "pnl": 1.01,
+      "pnl_pct": 2.05
+    },
+    {
+      "ticker": "KO",
+      "side": "long",
+      "qty": 0.5339,
+      "entry": 92.795,
+      "stop": 85.3714,
+      "target": 107.6422,
+      "opened": "2026-12-17",
+      "cost_basis": 49.57,
+      "forced": false,
+      "note": "RSI-2 1.5",
+      "exit_signal": {
+        "type": "sma",
+        "n": 5
+      },
+      "last": 92.81,
+      "unrealised": -0.02,
+      "exit": 93.54,
+      "reason": "sma exit",
+      "closed": "2026-12-18",
+      "proceeds": 49.92,
+      "pnl": 0.35,
+      "pnl_pct": 0.7
     }
   ],
   "equity_curve": [
@@ -1448,9 +1498,13 @@
     {
       "date": "2026-12-17",
       "equity": 396.62
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 397.16
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 145.66,
-  "equity": 396.62
+  "market_value": 0.0,
+  "equity": 397.16
 }
