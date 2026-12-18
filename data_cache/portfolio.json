@@ -17,8 +17,8 @@
         "type": "sma",
         "n": 5
       },
-      "last": 1314.4399,
-      "unrealised": 0.18
+      "last": 1316.58,
+      "unrealised": 0.26
     },
     {
       "ticker": "NOW",
@@ -35,8 +35,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 78.41,
-      "unrealised": 0.09
+      "last": 79.49,
+      "unrealised": 0.77
     },
     {
       "ticker": "UNH",
@@ -52,7 +52,9 @@
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
-      }
+      },
+      "last": 347.17,
+      "unrealised": -0.06
     }
   ],
   "closed": [
@@ -1521,10 +1523,10 @@
     },
     {
       "date": "2026-12-18",
-      "equity": 397.43
+      "equity": 398.13
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 99.58,
-  "equity": 397.43
+  "market_value": 149.99,
+  "equity": 398.13
 }
