@@ -1,6 +1,6 @@
 {
   "start_equity": 421.0,
-  "cash": 297.85,
+  "cash": 248.14,
   "positions": [
     {
       "ticker": "LLY",
@@ -16,7 +16,9 @@
       "exit_signal": {
         "type": "sma",
         "n": 5
-      }
+      },
+      "last": 1314.4399,
+      "unrealised": 0.18
     },
     {
       "ticker": "NOW",
@@ -29,6 +31,24 @@
       "cost_basis": 49.67,
       "forced": false,
       "note": "IBS 0.01",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 78.41,
+      "unrealised": 0.09
+    },
+    {
+      "ticker": "UNH",
+      "side": "long",
+      "qty": 0.143,
+      "entry": 347.42,
+      "stop": 319.6264,
+      "target": 434.275,
+      "opened": "2026-12-18",
+      "cost_basis": 49.71,
+      "forced": false,
+      "note": "IBS 0.06",
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
@@ -1501,10 +1521,10 @@
     },
     {
       "date": "2026-12-18",
-      "equity": 397.16
+      "equity": 397.43
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 0.0,
-  "equity": 397.16
+  "market_value": 99.58,
+  "equity": 397.43
 }
