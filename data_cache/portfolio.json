@@ -17,8 +17,8 @@
         "type": "sma",
         "n": 5
       },
-      "last": 1314.47,
-      "unrealised": 0.18
+      "last": 1314.28,
+      "unrealised": 0.17
     },
     {
       "ticker": "NOW",
@@ -35,8 +35,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 78.59,
-      "unrealised": 0.2
+      "last": 78.565,
+      "unrealised": 0.19
     },
     {
       "ticker": "CMCSA",
@@ -52,7 +52,9 @@
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
-      }
+      },
+      "last": 26.23,
+      "unrealised": -0.02
     }
   ],
   "closed": [
@@ -1549,10 +1551,10 @@
     },
     {
       "date": "2026-12-21",
-      "equity": 397.67
+      "equity": 397.63
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 99.69,
-  "equity": 397.67
+  "market_value": 149.38,
+  "equity": 397.63
 }
