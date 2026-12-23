@@ -1,6 +1,6 @@
 {
   "start_equity": 421.0,
-  "cash": 249.14,
+  "cash": 249.25,
   "positions": [
     {
       "ticker": "LLY",
@@ -17,26 +17,8 @@
         "type": "sma",
         "n": 5
       },
-      "last": 1320.89,
-      "unrealised": 0.42
-    },
-    {
-      "ticker": "NOW",
-      "side": "long",
-      "qty": 0.6346,
-      "entry": 78.235,
-      "stop": 71.9762,
-      "target": 97.7938,
-      "opened": "2026-12-18",
-      "cost_basis": 49.67,
-      "forced": false,
-      "note": "IBS 0.01",
-      "exit_signal": {
-        "type": "ibs",
-        "level": 0.8
-      },
-      "last": 77.99,
-      "unrealised": -0.18
+      "last": 1321.45,
+      "unrealised": 0.44
     },
     {
       "ticker": "ABT",
@@ -47,6 +29,24 @@
       "target": 132.5875,
       "opened": "2026-12-22",
       "cost_basis": 49.85,
+      "forced": false,
+      "note": "IBS 0.02",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 105.99,
+      "unrealised": -0.07
+    },
+    {
+      "ticker": "UNH",
+      "side": "long",
+      "qty": 0.145,
+      "entry": 344.11,
+      "stop": 316.5812,
+      "target": 430.1375,
+      "opened": "2026-12-23",
+      "cost_basis": 49.92,
       "forced": false,
       "note": "IBS 0.02",
       "exit_signal": {
@@ -1272,6 +1272,30 @@
       "proceeds": 50.74,
       "pnl": 1.01,
       "pnl_pct": 2.04
+    },
+    {
+      "ticker": "NOW",
+      "side": "long",
+      "qty": 0.6346,
+      "entry": 78.235,
+      "stop": 71.9762,
+      "target": 97.7938,
+      "opened": "2026-12-18",
+      "cost_basis": 49.67,
+      "forced": false,
+      "note": "IBS 0.01",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 77.99,
+      "unrealised": -0.18,
+      "exit": 78.875,
+      "reason": "ibs exit",
+      "closed": "2026-12-23",
+      "proceeds": 50.03,
+      "pnl": 0.36,
+      "pnl_pct": 0.72
     }
   ],
   "equity_curve": [
@@ -1578,9 +1602,13 @@
     {
       "date": "2026-12-22",
       "equity": 398.54
+    },
+    {
+      "date": "2026-12-23",
+      "equity": 399.04
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 99.55,
-  "equity": 398.54
+  "market_value": 99.87,
+  "equity": 399.04
 }
