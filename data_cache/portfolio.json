@@ -1,6 +1,6 @@
 {
   "start_equity": 421.0,
-  "cash": 300.59,
+  "cash": 250.39,
   "positions": [
     {
       "ticker": "UNH",
@@ -17,7 +17,7 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 350.35,
+      "last": 350.37,
       "unrealised": 0.88
     },
     {
@@ -31,6 +31,24 @@
       "cost_basis": 50.24,
       "forced": false,
       "note": "IBS 0.08",
+      "exit_signal": {
+        "type": "ibs",
+        "level": 0.8
+      },
+      "last": 393.37,
+      "unrealised": -0.05
+    },
+    {
+      "ticker": "MU",
+      "side": "long",
+      "qty": 0.066,
+      "entry": 760.19,
+      "stop": 699.3748,
+      "target": 950.2375,
+      "opened": "2026-12-24",
+      "cost_basis": 50.2,
+      "forced": false,
+      "note": "IBS 0.18",
       "exit_signal": {
         "type": "ibs",
         "level": 0.8
@@ -1663,10 +1681,10 @@
     },
     {
       "date": "2026-12-24",
-      "equity": 401.63
+      "equity": 401.59
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 50.8,
-  "equity": 401.63
+  "market_value": 101.0,
+  "equity": 401.59
 }
