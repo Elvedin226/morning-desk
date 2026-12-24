@@ -17,8 +17,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 106.74,
-      "unrealised": 0.29
+      "last": 106.78,
+      "unrealised": 0.3
     },
     {
       "ticker": "UNH",
@@ -35,8 +35,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 346.405,
-      "unrealised": 0.31
+      "last": 346.14,
+      "unrealised": 0.27
     },
     {
       "ticker": "MCD",
@@ -53,8 +53,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 284.29,
-      "unrealised": -0.04
+      "last": 284.79,
+      "unrealised": 0.04
     }
   ],
   "closed": [
@@ -1632,9 +1632,13 @@
     {
       "date": "2026-12-23",
       "equity": 400.02
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 400.09
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 150.37,
-  "equity": 400.02
+  "market_value": 150.44,
+  "equity": 400.09
 }
