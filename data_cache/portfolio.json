@@ -17,7 +17,7 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 384.11,
+      "last": 384.08,
       "unrealised": -1.23
     },
     {
@@ -35,8 +35,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 711.843,
-      "unrealised": -3.22
+      "last": 712.35,
+      "unrealised": -3.18
     },
     {
       "ticker": "ABT",
@@ -53,8 +53,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 107.045,
-      "unrealised": -0.24
+      "last": 107.02,
+      "unrealised": -0.25
     }
   ],
   "closed": [
@@ -1719,10 +1719,10 @@
     },
     {
       "date": "2026-12-29",
-      "equity": 397.62
+      "equity": 397.64
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 145.81,
-  "equity": 397.62
+  "market_value": 145.83,
+  "equity": 397.64
 }
