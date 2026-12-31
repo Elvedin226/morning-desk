@@ -17,8 +17,8 @@
         "type": "ibs",
         "level": 0.8
       },
-      "last": 110.21,
-      "unrealised": 1.23
+      "last": 110.035,
+      "unrealised": 1.15
     },
     {
       "ticker": "HD",
@@ -35,8 +35,8 @@
         "type": "sma",
         "n": 5
       },
-      "last": 319.29,
-      "unrealised": -0.82
+      "last": 319.0,
+      "unrealised": -0.87
     },
     {
       "ticker": "TXN",
@@ -52,7 +52,9 @@
       "exit_signal": {
         "type": "sma",
         "n": 5
-      }
+      },
+      "last": 282.11,
+      "unrealised": -0.2
     }
   ],
   "closed": [
@@ -1773,10 +1775,10 @@
     },
     {
       "date": "2026-12-31",
-      "equity": 398.29
+      "equity": 397.97
     }
   ],
   "created": "2026-09-04T01:45:36+00:00",
-  "market_value": 100.4,
-  "equity": 398.29
+  "market_value": 149.9,
+  "equity": 397.97
 }
